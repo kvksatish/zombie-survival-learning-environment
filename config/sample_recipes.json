@@ -1,0 +1,60 @@
+{
+  "source": "A small sample for the tests and a first start. Read the full table from the live game with scripts/save_game_recipes.py.",
+  "items": {
+    "2": {
+      "name": "Sticks"
+    },
+    "3": {
+      "name": "Cloth"
+    },
+    "4": {
+      "name": "Scrap Metal"
+    },
+    "8": {
+      "name": "Gunpowder"
+    },
+    "10": {
+      "name": "Torch"
+    },
+    "20": {
+      "name": "Bandage"
+    },
+    "70": {
+      "name": "9mm Ammo"
+    }
+  },
+  "recipes": [
+    {
+      "id": 10,
+      "makes": 10,
+      "count": 1,
+      "cost": {
+        "2": 1,
+        "3": 1
+      },
+      "station": null,
+      "tab": "util"
+    },
+    {
+      "id": 20,
+      "makes": 20,
+      "count": 1,
+      "cost": {
+        "3": 2
+      },
+      "station": null,
+      "tab": "med"
+    },
+    {
+      "id": 70,
+      "makes": 70,
+      "count": 12,
+      "cost": {
+        "4": 1,
+        "8": 2
+      },
+      "station": "bench",
+      "tab": "ammo"
+    }
+  ]
+}
