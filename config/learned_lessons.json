@@ -1,0 +1,18 @@
+[
+ {
+  "name": "ammunition-ran-out-at-night",
+  "date": "2026-10-08",
+  "evidence": "Loop run 1 (scripted player): 39 kills, 66 bullets, died at night with magazine 0 and reserve 0, 2 zombies within 5 m.",
+  "lesson": "Bullets must last into the night. Each bullet costs more, so the learner prefers the kill that needs fewer shots.",
+  "reward": {"per_bullet": -0.1},
+  "active": true
+ },
+ {
+  "name": "no-supply-delivered-in-any-run",
+  "date": "2026-10-08",
+  "evidence": "All runs before this lesson: 0 supplies delivered. The player used its time on fights and small items.",
+  "lesson": "The goal of the game is the car supplies. A delivered supply is worth more than several kills.",
+  "reward": {"per_supply_found": 10.0, "per_metre_to_mark": 0.02},
+  "active": true
+ }
+]
